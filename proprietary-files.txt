@@ -905,9 +905,7 @@ vendor/lib64/vendor.qti.snapdragonServices-V1-ndk.so
 vendor/lib64/vendor.qti.snapdragonServices.qape-V1-ndk.so
 
 # QMI
-vendor/bin/irsc_util
 vendor/bin/qrtr-ns
-vendor/etc/sec_config
 vendor/lib64/libidl.so
 vendor/lib64/libmdmdetect.so
 vendor/lib64/libqcci_legacy.so

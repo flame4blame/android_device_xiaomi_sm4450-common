@@ -110,9 +110,6 @@ on boot
     write /sys/class/block/mmcblk0/queue/iosched/slice_idle 0
     write /sys/class/block/mmcblk1/queue/iosched/slice_idle 0
 
-    # Allow access to memory hotplug device attributes
-    chown system system /sys/kernel/mem-offline/anon_migrate
-
 on post-fs-data
     # Create directory used for dump collection
     mkdir /data/vendor/ssrdump 0770 root system
@@ -167,9 +164,6 @@ on property:sys.boot_completed=1
     start kernel-boot
     start kernel-post-boot
     start memory-post-boot
-
-on property:vendor.pasr.enabled=false
-    stop pasr-hal
 
 on charger
     start kernel-post-boot

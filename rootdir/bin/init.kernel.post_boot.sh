@@ -75,21 +75,6 @@ function configure_zram_parameters() {
 	fi
 }
 
-verify_pasr_support()
-{
-	ddr_type=`od -An -tx /proc/device-tree/memory/ddr_device_type`
-	ddr_type5="08"
-
-	if [ -d /sys/kernel/mem-offline ]; then
-		#only LPDDR5 supports PAAR
-		if [ ${ddr_type:4:2} != $ddr_type5 ]; then
-			setprop vendor.pasr.activemode.enabled false
-		fi
-
-		setprop vendor.pasr.enabled true
-	fi
-}
-
 function configure_read_ahead_kb_values() {
 	MemTotalStr=`cat /proc/meminfo | grep MemTotal`
 	MemTotal=${MemTotalStr:16:8}
@@ -156,8 +141,6 @@ function configure_memory_parameters() {
 	if [ -f /sys/class/kgsl/kgsl/max_reclaim_limit ]; then
 		echo 25600 > /sys/class/kgsl/kgsl/max_reclaim_limit
 	fi
-
-	verify_pasr_support
 }
 
 # Set Memory parameters.

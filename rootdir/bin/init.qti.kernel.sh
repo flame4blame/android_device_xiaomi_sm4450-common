@@ -31,34 +31,6 @@
 # ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #=============================================================================
 
-verify_pasr_support()
-{
- 	ddr_type=`od -An -tx /proc/device-tree/memory/ddr_device_type`
-	ddr_type5="08"
-      # MIUI ADD: Performance_MemoryEnhance
-       devicename=`getprop ro.product.device`
-       # END Performance_MemoryEnhance
- 
-         if [ -d /sys/kernel/mem-offline ]; then
- 		#only LPDDR5 supports PAAR
- 		if [ ${ddr_type:4:2} != $ddr_type5 ]; then
- 			setprop vendor.pasr.activemode.enabled false
- 		fi
- 
-                 setprop vendor.pasr.enabled true
-          fi
- 
-          # MIUI ADD: Performance_MemoryEnhance
-          if [ "$devicename" == "flame" ] || [ "$devicename" == "blaze" ]; then
-                 echo 3 > /proc/sys/vm/page-cluster
-                 echo true > /sys/kernel/mm/swap/vma_ra_enabled
-          else
-                 echo 0 > /proc/sys/vm/page-cluster
-                 echo false > /sys/kernel/mm/swap/vma_ra_enabled
-          fi
-          # END Performance_MemoryEnhance
-}
-
 start_msm_irqbalance()
 {
          if [ -f /vendor/bin/msm_irqbalance ]; then
@@ -66,4 +38,3 @@ start_msm_irqbalance()
          fi
 }
 start_msm_irqbalance
-verify_pasr_support

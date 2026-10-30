@@ -69,6 +69,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libaudioutils_shim.so')
         .add_needed('libbluetooth_audio_session_aidl_shim.so')
         .binary_regex_replace(b'BluetoothAudioSession14GetAudioConfigEv', b'BluetoothAudioSession14GetAudioConfV4Ev'),
+    'vendor/etc/init/qms.rc': blob_fixup()
+        .patch_file('blob-patches/qms.patch'),
+    'vendor/etc/init/vendor.dpmd.rc': blob_fixup()
+        .patch_file('blob-patches/vendor.dpmd.patch'),
 }  # fmt: skip
 
 

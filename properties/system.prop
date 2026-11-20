@@ -7,6 +7,7 @@ persist.vendor.overlay.izat.optin=rro
 
 # Media
 media.stagefright.thumbnail.prefer_hw_codecs=true
+persist.vendor.sys.location.xtra.native_download=false
 
 # Radio
 persist.vendor.radio.atfwd.start=true

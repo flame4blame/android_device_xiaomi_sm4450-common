@@ -1179,24 +1179,12 @@ vendor/lib64/vendor.qti.ims.rcssipaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.ims.rcsuceaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.ims.uceaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
 
-# Init
-vendor/bin/init.class_main.sh
-vendor/bin/init.qcom.early_boot.sh
-vendor/bin/init.qcom.post_boot.sh
-vendor/bin/init.qcom.sh
-vendor/bin/init.qcrild.sh
-vendor/etc/init/vendor.qti.smp2p.rc
-
 # Kernel
-vendor/bin/init.kernel.post_boot-parrot.sh
-vendor/bin/init.kernel.post_boot-ravelin.sh
-vendor/bin/init.kernel.post_boot.sh
-vendor/bin/init.qti.kernel.sh
 vendor/bin/init.qti.write.sh
 vendor/bin/system_dlkm_modprobe.sh
 vendor/bin/vendor_modprobe.sh
-vendor/etc/init/hw/init.qti.kernel.rc
 vendor/etc/init/hw/init.qti.kernel.target.rc
+vendor/etc/init/vendor.qti.smp2p.rc
 
 # Keymaster
 vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
@@ -1444,6 +1432,7 @@ system_ext/etc/permissions/qcrilhook.xml
 system_ext/framework/qcrilhook.jar
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 vendor/bin/hw/qcrilNrd
+vendor/bin/init.qcrild.sh
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
 vendor/etc/init/qcrilNrd.rc

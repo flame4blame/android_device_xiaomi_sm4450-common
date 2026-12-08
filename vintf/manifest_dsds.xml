@@ -73,6 +73,11 @@
         <fqname>IUimLpa/UimLpa1</fqname>
     </hal>
     <hal format="aidl" override="true">
+        <name>vendor.qti.hardware.radio.qcriNvOpt</name>
+        <fqname>IqcriNvOpt/qcrinvopt0</fqname>
+        <fqname>IqcriNvOpt/qcrinvopt1</fqname>
+    </hal>
+    <hal format="aidl" override="true">
         <name>vendor.qti.hardware.radio.qcrilhook</name>
         <fqname>IQtiOemHook/oemhook0</fqname>
         <fqname>IQtiOemHook/oemhook1</fqname>

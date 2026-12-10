@@ -2,7 +2,6 @@
 persist.vendor.cne.feature=1
 
 # GNSS
-persist.sys.gps.selfRecovery=3
 persist.vendor.overlay.izat.optin=rro
 
 # Media

@@ -5,7 +5,11 @@
 
 prebuilt_etc {
     name: "fstab.default",
-    src: "etc/fstab.default",
+    src: select(soong_config_variable("XIAOMI_SM4450", "HAS_INIT_BOOT"), {
+        true: "etc/fstab_init_boot.default",
+        default: "etc/fstab.default",
+    }),
+    filename: "fstab.default",
     vendor: true,
     vendor_ramdisk_available: true,
 }

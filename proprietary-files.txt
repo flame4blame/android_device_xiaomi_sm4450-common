@@ -514,7 +514,6 @@ vendor/lib64/vendor.qti.ims.uceaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
 
 # Kernel
 vendor/bin/init.qti.write.sh
-vendor/bin/system_dlkm_modprobe.sh
 vendor/bin/vendor_modprobe.sh
 vendor/etc/init/hw/init.qti.kernel.target.rc
 vendor/etc/init/vendor.qti.smp2p.rc

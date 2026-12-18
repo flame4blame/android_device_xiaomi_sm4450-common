@@ -180,7 +180,7 @@ service vendor.msm_irqbalance /vendor/bin/msm_irqbalance -f /system/vendor/etc/m
     group root
     disabled
 
-service gki.modprobe /vendor/bin/system_dlkm_modprobe.sh
+service gki.modprobe /vendor/bin/modprobe -b -s -d /system_dlkm/lib/modules --all=/system_dlkm/lib/modules/modules.load
     class main
     user root
     group root system

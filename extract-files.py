@@ -50,7 +50,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.media.audio.common.types-V2-ndk.so', 'android.media.audio.common.types-V3-ndk.so'),
     (
         'vendor/bin/poweropt-service',
-        'vendor/lib64/hw/libaudioeffecthal.qti.so',
         'vendor/lib64/libdpps.so',
         'vendor/lib64/libsnapdragoncolor-manager.so',
     ): blob_fixup()
@@ -63,9 +62,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('sched_get_priority_min: 1')
         .add_line_if_missing('sched_get_priority_max: 1'),
     'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so': blob_fixup()
+        .replace_needed('libaudioserviceexampleimpl.so', 'libaudioserviceexampleimpl_vendor.so')
         .add_needed('libbluetooth_audio_session_qti_shim.so')
         .binary_regex_replace(b'BluetoothAudioSession14GetAudioConfigEv', b'BluetoothAudioSession14GetAudioConfQtEv'),
-    'vendor/lib64/libaudioserviceexampleimpl.so': blob_fixup()
+    'vendor/lib64/libaudioserviceexampleimpl_vendor.so': blob_fixup()
         .add_needed('libaudioutils_shim.so')
         .add_needed('libbluetooth_audio_session_aidl_shim.so')
         .binary_regex_replace(b'BluetoothAudioSession14GetAudioConfigEv', b'BluetoothAudioSession14GetAudioConfV4Ev'),

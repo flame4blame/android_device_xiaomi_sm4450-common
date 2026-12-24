@@ -180,8 +180,7 @@ BOARD_AVB_BOOT_ROLLBACK_INDEX_LOCATION := 3
 # VINTF
 DEVICE_MANIFEST_SKUS := ravelin
 DEVICE_MANIFEST_RAVELIN_FILES += \
-    $(COMMON_PATH)/vintf/manifest_ravelin.xml \
-    hardware/qcom-caf/sm8450-6.6/audio/primary-hal/configs/parrot/manifest_audio_qti_services.xml
+    $(COMMON_PATH)/vintf/manifest_ravelin.xml
 
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix_aidl.xml
 

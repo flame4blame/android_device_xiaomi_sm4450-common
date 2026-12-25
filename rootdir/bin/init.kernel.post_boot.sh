@@ -86,7 +86,7 @@ function configure_read_ahead_kb_values() {
 
 	# Set 128 for <= 4GB &
 	# set 512 for >= 5GB targets.
-	if [ $MemTotal -le 3145728 ]; then
+	if [ $MemTotal -le 4194304 ]; then
 		ra_kb=128
 	else
 		ra_kb=512
@@ -105,7 +105,7 @@ function configure_read_ahead_kb_values() {
 function configure_memory_parameters() {
 	configure_zram_parameters
 	configure_read_ahead_kb_values
-	ProductName=`getprop ro.product.device`
+	echo 3 > /proc/sys/vm/page-cluster
 	echo 100 > /proc/sys/vm/swappiness
 
 	# Disable periodic kcompactd wakeups. We do not use THP, so having many
@@ -130,9 +130,6 @@ function configure_memory_parameters() {
 	# wsf Range : 1..1000 So set to bare minimum value 1.
 	echo 1 > /proc/sys/vm/watermark_scale_factor
 
-	if [ "$ProductName" == "flame" ]; then
-		echo 1 > /proc/sys/vm/watermark_scale_factor
-	fi
 	#Set per-app max kgsl reclaim limit and per shrinker call limit
 	if [ -f /sys/class/kgsl/kgsl/page_reclaim_per_call ]; then
 		echo 38400 > /sys/class/kgsl/kgsl/page_reclaim_per_call
@@ -162,8 +159,5 @@ case "$chipfamily" in
           ;;
 esac
 
-ProductName=`getprop ro.product.device`
-if [ "$ProductName" == "flame" ]; then
-	sleep 600
-	echo 100 > /proc/sys/vm/watermark_scale_factor
-fi
+sleep 600
+echo 100 > /proc/sys/vm/watermark_scale_factor

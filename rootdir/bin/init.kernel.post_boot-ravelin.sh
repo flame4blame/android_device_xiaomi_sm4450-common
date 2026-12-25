@@ -135,7 +135,7 @@ echo 0 > /sys/devices/system/cpu/cpufreq/policy6/walt/pl
 echo "0:672000 6:691200" > /data/vendor/perfd/default_scaling_min_freq
 
 # configure input boost settings
-echo 1804800 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
+echo 1286400 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
 echo 120 > /proc/sys/walt/input_boost/input_boost_ms
 
 # colocation V3 settings

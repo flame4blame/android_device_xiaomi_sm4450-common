@@ -1,4 +1,8 @@
+# Camera
+type vendor_sysfs_qvga_file, fs_type, sysfs_type;
+
 # Display
+type sysfs_lcm_name, fs_type, sysfs_type;
 type vendor_sysfs_displayfeature, fs_type, sysfs_type;
 
 # Fingerprint
@@ -9,6 +13,7 @@ type vendor_mac_vendor_data_file, data_file_type, file_type, mlstrustedobject;
 
 # Proximity
 type proc_tp_virtual_proximity, fs_type, proc_type;
+type sysfs_tp_virtual_prox, fs_type, sysfs_type;
 
 # Thermal
 type thermal_data_file, data_file_type, file_type;

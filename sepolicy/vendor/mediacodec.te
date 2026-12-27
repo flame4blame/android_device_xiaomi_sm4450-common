@@ -1,0 +1,2 @@
+dontaudit mediacodec default_prop:file read;
+dontaudit mediacodec zygote_config_prop:file read;

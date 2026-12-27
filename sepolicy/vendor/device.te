@@ -1,2 +1,5 @@
 # Fingerprint
 type vendor_fingerprint_device, dev_type;
+
+# Mievent
+type vendor_miev_device, dev_type;

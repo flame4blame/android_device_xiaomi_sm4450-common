@@ -1,2 +1,3 @@
 allow vendor_sensors vendor_sysfs_battery_supply:dir search;
 allow vendor_sensors vendor_sysfs_battery_supply:file { getattr open read write };
+allow vendor_sensors sysfs_lcm_name:file r_file_perms;

@@ -10,6 +10,9 @@
 /(vendor|system/vendor)/bin/hw/vendor\.silead\.hardware\.fingerprintext-service u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.xiaomi u:object_r:hal_fingerprint_default_exec:s0
 
+# Mievent
+/dev/miev u:object_r:vendor_miev_device:s0
+
 # MliPay
 /(odm|vendor/odm|system/vendor)/bin/mlipayd u:object_r:hal_mlipay_default_exec:s0
 

@@ -1,5 +1,6 @@
 # Bluetooth
 ro.vendor.oem.btmac u:object_r:vendor_btmac_prop:s0
+ro.vendor.ril.oem.btmac u:object_r:vendor_btmac_prop:s0
 
 # Camera
 vendor.camera.sensor. u:object_r:vendor_camera_sensor_prop:s0
@@ -50,3 +51,4 @@ vendor.sys.thermal.data.path u:object_r:vendor_thermal_normal_prop:s0
 
 # Wifi
 ro.vendor.oem.wifimac u:object_r:vendor_wifimac_prop:s0
+ro.vendor.ril.oem.wifimac u:object_r:vendor_wifimac_prop:s0

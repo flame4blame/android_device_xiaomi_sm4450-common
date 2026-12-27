@@ -1,3 +1,6 @@
+# Bluetooth
+ro.vendor.oem.btmac u:object_r:vendor_btmac_prop:s0
+
 # Camera
 vendor.camera.sensor. u:object_r:vendor_camera_sensor_prop:s0
 
@@ -36,10 +39,14 @@ persist.vendor.sys.wv_rkp.status u:object_r:vendor_payment_security_prop:s0
 vendor.sys.feature_state u:object_r:vendor_payment_security_prop:s0
 vendor.sys.rpmb_state u:object_r:vendor_payment_security_prop:s0
 
-# Ril
-ro.vendor.oem.wifimac u:object_r:vendor_wifimac_prop:s0
-ro.vendor.oem.btmac u:object_r:vendor_btmac_prop:s0
+# Radio
+odm.ril.radio.status. u:object_r:vendor_radio_prop:s0
+persist.vendor.oem.cta_code u:object_r:vendor_radio_prop:s0
+ro.vendor.oem.ctacode u:object_r:vendor_radio_prop:s0
 
 # Thermal
+vendor.sys.thermal.bcl.boot_completed u:object_r:vendor_thermal_normal_prop:s0
 vendor.sys.thermal.data.path u:object_r:vendor_thermal_normal_prop:s0
 
+# Wifi
+ro.vendor.oem.wifimac u:object_r:vendor_wifimac_prop:s0

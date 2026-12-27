@@ -4,6 +4,7 @@ type mi_thermald_exec, exec_type, file_type, vendor_file_type;
 r_dir_file(mi_thermald, sysfs)
 r_dir_file(mi_thermald, sysfs_leds)
 r_dir_file(mi_thermald, sysfs_thermal)
+r_dir_file(mi_thermald, vendor_sysfs_displayfeature)
 
 allow mi_thermald init:unix_stream_socket connectto;
 allow mi_thermald mi_thermald:capability { chown fowner sys_admin };

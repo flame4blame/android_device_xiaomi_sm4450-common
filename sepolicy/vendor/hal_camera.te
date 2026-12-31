@@ -1,8 +1,14 @@
 allow hal_camera_default ctl_start_prop:property_service set;
+allow hal_camera_default mnt_vendor_file:dir search;
+allow hal_camera_default proc_meminfo:file r_file_perms;
+allow hal_camera_default vendor_sysfs_battery_supply:dir search;
+allow hal_camera_default vendor_sysfs_battery_supply:file r_file_perms;
+allow hal_camera_default vendor_sysfs_qvga_file:file rw_file_perms;
 
 get_prop(hal_camera_default, ctl_start_prop)
 get_prop(hal_camera_default, vendor_soc_id_prop)
 
+set_prop(hal_camera_default, vendor_camera_prop)
 set_prop(hal_camera_default, vendor_camera_sensor_prop)
 
 dontaudit hal_camera graphics_device:dir search;

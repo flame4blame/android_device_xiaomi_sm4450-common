@@ -1,3 +1,10 @@
+# Camera
+genfscon sysfs /devices/virtual/qvga/qvga/cam_name u:object_r:vendor_sysfs_qvga_file:s0
+genfscon sysfs /devices/virtual/qvga/qvga/rear_qvga u:object_r:vendor_sysfs_qvga_file:s0
+
+# Display
+genfscon sysfs /android_lcd/lockdown_info u:object_r:sysfs_lcm_name:s0
+
 # Proximity
 genfscon proc /tp_proximity_data u:object_r:proc_tp_virtual_proximity:s0
 genfscon proc /tp_proximity_switch u:object_r:proc_tp_virtual_proximity:s0
